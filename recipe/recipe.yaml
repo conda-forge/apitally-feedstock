@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "1.0.1"
+  version: "1.0.2"
 
 package:
   name: apitally
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/a/apitally/apitally-${{ version }}.tar.gz
-  sha256: 4e6fb455a87a04ffaf9f7d788a2086a64480fde4827676e3d30b8af13f8cc0d3
+  sha256: 4a121ccc12e3e69e29f4cec497687f2dc8f0d695095bb2b1893361104a19ef80
 
 build:
   number: 0
